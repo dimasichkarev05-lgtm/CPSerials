@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">CPSerials</string>
+    <string name="show_poster">Постер</string>
+    <string name="seasons_format">Сезоны: %d</string>
+    <string name="favorite">Избранный</string>
+    <string name="genres_title">Жанры</string>
+    <string name="genres_reset">Сбросить</string>
+    <string name="genres_apply">Применить</string>
+
 </resources>

@@ -2,4 +2,19 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+        <color name="primary">#6E3E92</color>
+        <color name="onPrimary">#FFFFFF</color>
+        <color name="secondary">#7B59A8</color>
+        <color name="background">#F6F2F8</color>
+        <color name="surface">#FFFFFF</color>
+        <color name="onSurface">#221B27</color>
+        <color name="accent">#FF914D</color>
+        <color name="outline">#D4C7E6</color>
+    <!-- Error -->
+    <color name="md_theme_error">#B3261E</color>
+    <!-- Custom -->
+    <color name="rating_yellow">#FFC107</color>
+    <color name="card_stroke">#2A2A2A</color>
+    <color name="text_secondary">#B0B0B0</color>
+
 </resources>
